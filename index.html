@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brasa &amp; Sal – Churrascaria Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">BRASA <span>&amp;</span> SAL</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#reserva">Reservas</a></li>
+      </ul>
+      <a href="https://wa.me/5511999999999?text=Olá!+Gostaria+de+fazer+uma+reserva." target="_blank" class="btn-reservar">Reservar Mesa</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="hero-img" style="background-image:url('https://picsum.photos/seed/brasahero/1920/1080')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🔥 Churrascaria Premium · São Paulo</div>
+      <h1 class="hero-title">A experiência autêntica<br>do <span>churrasco brasileiro</span></h1>
+      <p class="hero-sub">Cortes nobres selecionados, brasa controlada e um ambiente que celebra a cultura do churrasco. Em SP desde 2008.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5511999999999?text=Olá!+Gostaria+de+fazer+uma+reserva." target="_blank" class="btn-primary">Reservar Mesa</a>
+        <a href="#cardapio" class="btn-outline">Ver Cardápio →</a>
+      </div>
+    </div>
+    <div class="hero-scroll"><span></span></div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stat">
+      <div class="stat-number"><span class="stat-num" data-target="16">0</span><span class="stat-unit">+</span></div>
+      <div class="stat-label">Anos de tradição</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <div class="stat-number"><span class="stat-num" data-target="250">0</span><span class="stat-unit">+</span></div>
+      <div class="stat-label">Pratos por dia</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <div class="stat-number"><span class="stat-num" data-target="12">0</span><span class="stat-unit">+</span></div>
+      <div class="stat-label">Tipos de corte</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <div class="stat-number"><span class="stat-num" data-target="4">0</span><span class="stat-unit">.9★</span></div>
+      <div class="stat-label">Avaliação média</div>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section">
+    <div class="container sobre-grid">
+      <div class="sobre-img-wrap fade-in">
+        <img src="https://picsum.photos/seed/brasachef/700/800" alt="Chef Brasa e Sal">
+        <div class="sobre-tag">🏆 Melhor Churrascaria SP 2024</div>
+      </div>
+      <div class="sobre-text fade-in">
+        <div class="section-label">Nossa história</div>
+        <h2 class="section-title">Tradição que vai<br>além do prato</h2>
+        <p>Em 2008, o churrasqueiro Seu Afonso abriu um pequeno espaço no bairro do Itaim. O que era um sonho virou referência. Hoje, o Brasa &amp; Sal é sinônimo de cortes nobres, brasa no ponto e hospitalidade genuína.</p>
+        <p style="color:var(--gray-lt);line-height:1.8;margin-top:12px">Cada peça de carne é selecionada a dedo de produtores parceiros do Sul e Centro-Oeste. Do tempero ao ponto da brasa, nada é deixado ao acaso.</p>
+        <div class="sobre-pills">
+          <span>🌿 Ingredientes selecionados</span>
+          <span>🔥 Brasa controlada</span>
+          <span>👨‍🍳 Chef premiado</span>
+          <span>🍷 Carta de vinhos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO -->
+  <section id="cardapio" class="section bg-dark2">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">O que servimos</div>
+        <h2 class="section-title">Nosso Cardápio</h2>
+        <p class="section-sub">Pratos elaborados com carnes de primeira e acompanhamentos artesanais.</p>
+      </div>
+      <div class="tabs fade-in">
+        <button class="tab-btn active" data-tab="carnes">🥩 Carnes</button>
+        <button class="tab-btn" data-tab="acomp">🥗 Acompanhamentos</button>
+        <button class="tab-btn" data-tab="bebidas">🍷 Bebidas</button>
+      </div>
+
+      <div class="tab-content active" id="tab-carnes">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://picsum.photos/seed/carne1/400/280" alt="Picanha" loading="lazy"></div>
+            <div class="menu-info">
+              <div class="menu-tag">Corte nobre</div>
+              <div class="menu-name">Picanha ao Alho</div>
+              <div class="menu-desc">500g de picanha premium grelhada na brasa, servida com farofa e vinagrete artesanal.</div>
+              <div class="menu-price">R$ 89,90</div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://picsum.photos/seed/carne2/400/280" alt="Costela" loading="lazy"></div>
+            <div class="menu-info">
+              <div class="menu-tag">Especialidade</div>
+              <div class="menu-name">Costela de 12h</div>
+              <div class="menu-desc">Costela bovina assada por 12 horas na brasa baixa. Desmancha na boca. Para 2 pessoas.</div>
+              <div class="menu-price">R$ 148,00</div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://picsum.photos/seed/carne3/400/280" alt="Maminha" loading="lazy"></div>
+            <div class="menu-info">
+              <div class="menu-tag">Clássico</div>
+              <div class="menu-name">Maminha Temperada</div>
+              <div class="menu-desc">Corte macio com tempero secreto da casa. Acompanha arroz, feijão e salada.</div>
+              <div class="menu-price">R$ 72,00</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-acomp">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://picsum.photos/seed/acomp1/400/280" alt="Farofa" loading="lazy"></div>
+            <div class="menu-info">
+              <div class="menu-tag">Acompanhamento</div>
+              <div class="menu-name">Farofa da Casa</div>
+              <div class="menu-desc">Farofa artesanal com bacon, cebola caramelizada e ervas frescas. Porção para 2.</div>
+              <div class="menu-price">R$ 28,00</div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://picsum.photos/seed/acomp2/400/280" alt="Vinagrete" loading="lazy"></div>
+            <div class="menu-info">
+              <div class="menu-tag">Acompanhamento</div>
+              <div class="menu-name">Vinagrete Especial</div>
+              <div class="menu-desc">Tomate, cebola e pimentão picados na hora, temperados com azeite importado.</div>
+              <div class="menu-price">R$ 18,00</div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://picsum.photos/seed/acomp3/400/280" alt="Pão de alho" loading="lazy"></div>
+            <div class="menu-info">
+              <div class="menu-tag">Aperitivo</div>
+              <div class="menu-name">Pão de Alho Especial</div>
+              <div class="menu-desc">Pão artesanal com manteiga de alho e ervas, assado na brasa. 4 unidades.</div>
+              <div class="menu-price">R$ 22,00</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-bebidas">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://picsum.photos/seed/beb1/400/280" alt="Vinho" loading="lazy"></div>
+            <div class="menu-info">
+              <div class="menu-tag">Vinho</div>
+              <div class="menu-name">Malbec Reserva</div>
+              <div class="menu-desc">Vinho argentino encorpado, perfeito para acompanhar carnes vermelhas. Garrafa 750ml.</div>
+              <div class="menu-price">R$ 118,00</div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://picsum.photos/seed/beb2/400/280" alt="Caipirinha" loading="lazy"></div>
+            <div class="menu-info">
+              <div class="menu-tag">Drinks</div>
+              <div class="menu-name">Caipirinha Artesanal</div>
+              <div class="menu-desc">Limão siciliano, limão taiti ou morango. Cachaça premium da casa.</div>
+              <div class="menu-price">R$ 29,00</div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://picsum.photos/seed/beb3/400/280" alt="Sucos" loading="lazy"></div>
+            <div class="menu-info">
+              <div class="menu-tag">Não alcoólico</div>
+              <div class="menu-name">Sucos Naturais</div>
+              <div class="menu-desc">Frutas da estação batidas na hora: maracujá, manga, abacaxi com hortelã e mais.</div>
+              <div class="menu-price">R$ 14,00</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">Nosso espaço</div>
+        <h2 class="section-title">Galeria</h2>
+      </div>
+      <div class="gallery-grid fade-in">
+        <div class="gallery-item tall"><img src="https://picsum.photos/seed/gal1/600/800" alt="Ambiente" loading="lazy"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/seed/gal2/600/380" alt="Brasa" loading="lazy"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/seed/gal3/600/380" alt="Mesa" loading="lazy"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/seed/gal4/600/380" alt="Carne" loading="lazy"></div>
+        <div class="gallery-item wide"><img src="https://picsum.photos/seed/gal5/900/380" alt="Salão" loading="lazy"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/seed/gal6/600/380" alt="Detalhes" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVA -->
+  <section id="reserva" class="section bg-dark2">
+    <div class="container reserva-grid">
+      <div class="reserva-info fade-in">
+        <div class="section-label">Faça sua reserva</div>
+        <h2 class="section-title">Reserve sua<br>mesa agora</h2>
+        <p style="color:var(--gray-lt);line-height:1.8;margin-bottom:28px">Garanta seu espaço para uma experiência inesquecível. Atendemos de terça a domingo, das 12h às 23h.</p>
+        <ul class="reserva-list">
+          <li>📍 Rua das Brasas, 254 – Itaim Bibi, SP</li>
+          <li>📞 (11) 9999-9999</li>
+          <li>⏰ Ter–Dom: 12h–23h</li>
+          <li>🅿️ Estacionamento conveniado</li>
+        </ul>
+        <a href="https://wa.me/5511999999999?text=Olá!+Gostaria+de+fazer+uma+reserva+no+Brasa+e+Sal." target="_blank" class="btn-primary">💬 Reservar pelo WhatsApp</a>
+      </div>
+      <div class="reserva-img-wrap fade-in">
+        <img src="https://picsum.photos/seed/brasasal/700/600" alt="Salão Brasa e Sal">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">BRASA <span>&amp;</span> SAL</div>
+        <p class="footer-tagline">O churrasco que você nunca esquece.</p>
+      </div>
+      <div>
+        <p class="footer-col-title">Navegação</p>
+        <div class="footer-links">
+          <a href="#inicio">Início</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#cardapio">Cardápio</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#reserva">Reservas</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Contato</p>
+        <div class="footer-links">
+          <a href="#">📸 @brasaesal</a>
+          <a href="https://wa.me/5511999999999" target="_blank">💬 WhatsApp</a>
+          <a href="#">📍 Itaim Bibi, SP</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Brasa &amp; Sal Churrascaria – Todos os direitos reservados</span>
+      <span>Criado por <strong>RD Webdesign</strong></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
